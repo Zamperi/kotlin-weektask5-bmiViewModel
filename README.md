@@ -1,4 +1,4 @@
-# Weektask 4 - Scaffold and Navigation
+# Weektask 5 - BMI and ViewModel
 ## Dividing app into components
 
 ## Exercixe
